@@ -20,11 +20,14 @@ import { SinglePostGalleryPage } from './components/SinglePostGalleryPage';
 import { ServicePDF } from './components/ServicePDF';
 import { WorkshopProjectPage } from './components/WorkshopProjectPage';
 import { LinkedInOfferPage } from './components/LinkedInOfferPage';
+import { SharjahProjectPage } from './components/SharjahProjectPage';
+import { LogoDesignProjectPage } from './components/LogoDesignProjectPage';
+import { ThreeFoldersProjectPage } from './components/ThreeFoldersProjectPage';
 import { Footer } from './components/Footer';
 import { WhatsAppButton } from './components/WhatsAppButton';
 import './styles/globals.css';
 
-type PageType = 'home' | 'm00-studio' | 'personal-works' | 'contact' | 'process' | 'wb-plus' | 'r-plus-plus' | 'aso' | 'base39' | 'base39-case-study' | 'oudlover' | 'oudlover-case-study' | 'nua' | 'artrevo' | 'mawja' | 'carousel-gallery' | 'single-gallery' | 'services' | 'workshop' | 'case-study' | 'linkedin-offer';
+type PageType = 'home' | 'm00-studio' | 'personal-works' | 'contact' | 'process' | 'wb-plus' | 'r-plus-plus' | 'aso' | 'base39' | 'base39-case-study' | 'oudlover' | 'oudlover-case-study' | 'nua' | 'artrevo' | 'mawja' | 'carousel-gallery' | 'single-gallery' | 'services' | 'workshop' | 'case-study' | 'linkedin-offer' | 'sharjah' | 'logo-design' | 'three-folders';
 
 export default function App() {
   const [isLoading, setIsLoading] = useState(true);
@@ -59,6 +62,8 @@ export default function App() {
 
           <AnimatePresence mode="wait">
             {currentPage === 'home' && <HeroSection key="home" onSectionClick={handleSectionClick} />}
+            {currentPage === 'sharjah' && <SharjahProjectPage key="sharjah" onBack={handleBack} />}
+            {currentPage === 'logo-design' && <LogoDesignProjectPage key="logo-design" onBack={handleBack} />}
             {currentPage === 'm00-studio' && <M00StudioPage key="m00-studio" onBack={handleBack} />}
             {currentPage === 'personal-works' && <PersonalWorksPage key="personal-works" onBack={handleBack} onProjectClick={handleSectionClick} />}
             {currentPage === 'contact' && <ContactPage key="contact" onBack={handleBack} onServicesClick={() => setCurrentPage('services')} />}
@@ -76,6 +81,7 @@ export default function App() {
             {currentPage === 'services' && <ServicePDF key="services" onBack={handleBack} />}
             {currentPage === 'workshop' && <WorkshopProjectPage key="workshop" onBack={handleBack} />}
             {currentPage === 'linkedin-offer' && <LinkedInOfferPage key="linkedin-offer" onBack={handleBack} />}
+            {currentPage === 'three-folders' && <ThreeFoldersProjectPage key="three-folders" onBack={handleBack} />}
           </AnimatePresence>
 
           {currentPage === 'home' && <Footer />}
