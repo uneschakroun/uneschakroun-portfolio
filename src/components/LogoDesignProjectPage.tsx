@@ -7,7 +7,6 @@ import logo04 from '../assets/LogoDesign-04.png';
 import logo05 from '../assets/LogoDesign-05.png';
 import logo06 from '../assets/LogoDesign-06.png';
 import logo07 from '../assets/LogoDesign-07.png';
-import logo08 from '../assets/LogoDesign-08.png';
 import logo09 from '../assets/LogoDesign-09.png';
 import logo10 from '../assets/LogoDesign-10.png';
 
@@ -15,7 +14,7 @@ interface LogoDesignProjectPageProps {
   onBack: () => void;
 }
 
-const images = [logo01, logo02, logo03, logo04, logo05, logo06, logo07, logo08, logo09, logo10];
+const images = [logo01, logo02, logo03, logo04, logo05, logo06, logo07, logo09, logo10];
 
 export function LogoDesignProjectPage({ onBack }: LogoDesignProjectPageProps) {
   return (
