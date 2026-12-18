@@ -30,7 +30,7 @@ export function HeroSection({ onSectionClick }: HeroSectionProps) {
             <div className="flex items-center gap-3 mb-6">
               <div className="h-[2px] w-12 sm:w-16 bg-[#c1ff72]"></div>
               <span className="text-xs sm:text-sm text-white/40 uppercase tracking-[0.3em] font-bold">
-                Based in Morocco · Open to Europe
+                Portfolio
               </span>
             </div>
             <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 sm:mb-6 uppercase leading-[1.1]">
